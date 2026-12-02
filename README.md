@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://www.cruxcode.dev"><img src="https://img.shields.io/badge/cruxcode.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
-  <a href="https://medium.com/@engmohammed633"><img src="https://img.shields.io/badge/Medium-Dr.%20Angular-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://medium.com/@drangular"><img src="https://img.shields.io/badge/Medium-Dr.%20Angular-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://stackoverflow.com/users/24319552/mohammed-khaled"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-abdelfattah-frontend"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-khaled-saad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.upwork.com/freelancers/drangular"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
 </p>
 
@@ -67,8 +67,8 @@ I own architecture end to end: frontend, backend, AI services and the delivery p
 
 | Project | What it is |
 | --- | --- |
-| [**CRUXIDE**](https://github.com/mohamed-abdelfattah-frontend/CRUXIDE) | A track-based developer experience for VS Code: curated tooling, AI skills, engineering rules and code-review guidance in one secure workspace. |
-| [**react-auth**](https://github.com/mohamed-abdelfattah-frontend/react-auth) | A bilingual (English/Arabic, LTR/RTL) e-commerce SPA with a separate admin panel and a clean guard, error and content architecture. React 19, TypeScript, Zustand, Tailwind. |
+| [**CRUXIDE**](https://github.com/mohammed-khaled-saad/CRUXIDE) | A track-based developer experience for VS Code: curated tooling, AI skills, engineering rules and code-review guidance in one secure workspace. |
+| [**react-auth**](https://github.com/mohammed-khaled-saad/react-auth) | A bilingual (English/Arabic, LTR/RTL) e-commerce SPA with a separate admin panel and a clean guard, error and content architecture. React 19, TypeScript, Zustand, Tailwind. |
 | [**cruxcode.dev**](https://www.cruxcode.dev) | My studio site and product hub, home of CRUXIDE and the CRUXCODE design system. |
 
 Most of my production work lives in private repositories. Happy to walk through architecture and code in a call.
@@ -84,13 +84,13 @@ Most of my production work lives in private repositories. Happy to walk through 
 
 I write as **Dr. Angular** on Medium about Angular, React and Next.js, AI apps and web security, always from real production experience.
 
-👉 [Read my articles on Medium](https://medium.com/@engmohammed633)
+👉 [Read my articles on Medium](https://medium.com/@drangular)
 
 ## Let's work together
 
 I take on a small number of projects in **architecture, full-stack builds and AI product development**.
-The best way to reach me is [Upwork](https://www.upwork.com/freelancers/drangular) or [LinkedIn](https://www.linkedin.com/in/mohamed-abdelfattah-frontend).
+The best way to reach me is [Upwork](https://www.upwork.com/freelancers/drangular) or [LinkedIn](https://www.linkedin.com/in/mohammed-khaled-saad).
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohamed-abdelfattah-frontend&style=flat-square&color=000000&label=profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mohammed-khaled-saad&style=flat-square&color=000000&label=profile+views" alt="Profile views" />
 </p>
