@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm **Mohammed Khaled**, a software architect based in Riyadh with **9+ years** of designing and shipping production web platforms, from the database schema to the last pixel.
+I'm **Mohammed Khaled**, a software architect from Egypt, based in Riyadh, Saudi Arabia, with **9+ years** of designing and shipping production web platforms, from the database schema to the last pixel.
 
 I own architecture end to end: frontend, backend, AI services and the delivery pipeline that ties them together. Most of my work runs in large enterprise and government-scale systems, where performance, security and accessibility are requirements, not extras.
 
